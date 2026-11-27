@@ -19,11 +19,20 @@ premiers points :
    le jeu n'a plus besoin de les décompresser. Les originaux sont sauvegardés dans
    `Documents\Euro Truck Simulator 2\mod_backup_ets2turbo`, et `restaurer` les remet en place.
 
-## Compilation (sous Windows)
+## Installation : rien à installer
 
-1. Installe Rust : https://rustup.rs
-2. Dans ce dossier : `cargo build --release`
-3. L'exécutable est `target\release\ets2-turbo.exe`
+1. Télécharge `dist/ets2-turbo.exe` (un seul fichier, aucune dépendance).
+2. Double-clique dessus. C'est tout.
+
+Au premier lancement, Windows peut afficher « Windows a protégé votre ordinateur »
+(le fichier n'est pas signé) : clique sur **Informations complémentaires** puis
+**Exécuter quand même**.
+
+<details><summary>Recompiler soi-même (facultatif, développeurs)</summary>
+
+`cargo build --release --target x86_64-pc-windows-gnu` (depuis Linux, avec mingw-w64),
+ou simplement `cargo build --release` sous Windows.
+</details>
 
 ## Utilisation
 
